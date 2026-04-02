@@ -1,0 +1,225 @@
+import React from 'react';
+import { Shield, Target, Heart, Users, Award, TrendingUp } from 'lucide-react';
+import { companyInfo } from '../mock/mockData';
+
+export const About = () => {
+  const values = [
+    {
+      icon: Shield,
+      title: "Trust & Integrity",
+      description: "Building long-term relationships through honest and transparent business practices"
+    },
+    {
+      icon: TrendingUp,
+      title: "Efficiency",
+      description: "Streamlined operations ensuring timely delivery and optimal supply chain performance"
+    },
+    {
+      icon: Award,
+      title: "Quality Assurance",
+      description: "Rigorous quality checks at every stage to guarantee authentic pharmaceutical products"
+    },
+    {
+      icon: Users,
+      title: "Customer Focus",
+      description: "Dedicated support and personalized service for all our business partners"
+    }
+  ];
+
+  const milestones = [
+    { year: "Founded", title: "Establishment", description: "Started operations in Lucknow with a vision to transform pharmaceutical distribution" },
+    { year: "50+", title: "Manufacturer Partners", description: "Established partnerships with leading pharmaceutical companies" },
+    { year: "500+", title: "Active Distributors", description: "Built a network of trusted distribution partners across India" },
+    { year: "15+", title: "States Covered", description: "Expanded reach to serve pharmaceutical needs across multiple states" }
+  ];
+
+  return (
+    <div className="min-h-screen">
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-blue-600 to-green-600 text-white py-20">
+        <div className="max-w-7xl mx-auto px-4 text-center">
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">
+            About Har Krishna Pharma
+          </h1>
+          <p className="text-xl text-blue-100 max-w-3xl mx-auto">
+            Building India's most trusted pharmaceutical distribution network
+          </p>
+        </div>
+      </section>
+
+      {/* Mission & Vision */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12">
+            <div className="bg-gradient-to-br from-blue-50 to-white p-8 md:p-12 rounded-3xl border border-blue-100">
+              <div className="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mb-6">
+                <Target className="text-white" size={32} />
+              </div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Mission</h2>
+              <p className="text-lg text-gray-700 leading-relaxed">
+                To bridge the gap between pharmaceutical manufacturers and distributors by providing reliable, efficient, and compliant distribution solutions. We strive to ensure that quality medicines reach every corner of India, contributing to better healthcare accessibility for all.
+              </p>
+            </div>
+
+            <div className="bg-gradient-to-br from-green-50 to-white p-8 md:p-12 rounded-3xl border border-green-100">
+              <div className="w-16 h-16 bg-green-600 rounded-2xl flex items-center justify-center mb-6">
+                <Heart className="text-white" size={32} />
+              </div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Vision</h2>
+              <p className="text-lg text-gray-700 leading-relaxed">
+                To become India's leading pharmaceutical wholesale distributor, recognized for our integrity, efficiency, and commitment to quality. We envision a future where every medical shop and distributor has seamless access to genuine pharmaceutical products through our network.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Company Story */}
+      <section className="py-20 bg-gradient-to-br from-blue-50 to-green-50">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+            Our Story
+          </h2>
+          <div className="bg-white p-8 md:p-12 rounded-3xl shadow-xl">
+            <p className="text-lg text-gray-700 leading-relaxed mb-6">
+              Founded by <span className="font-semibold text-blue-600">{companyInfo.owner}</span>, Har Krishna Pharma began with a simple yet powerful vision: to create a trustworthy pharmaceutical distribution network that serves both manufacturers and distributors with equal dedication.
+            </p>
+            <p className="text-lg text-gray-700 leading-relaxed mb-6">
+              Starting from our headquarters in Lucknow, we have grown into a pan-India operation, serving 15+ states with a comprehensive portfolio of pharmaceutical products. Our success is built on the foundation of trust, quality, and unwavering commitment to our partners.
+            </p>
+            <p className="text-lg text-gray-700 leading-relaxed">
+              Today, we are proud to be the preferred distribution partner for leading pharmaceutical manufacturers and the trusted supplier for hundreds of medical shops and distributors across India. Every day, we work towards making quality healthcare accessible to millions.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Values */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Our Core Values
+            </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              The principles that guide everything we do
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {values.map((value, index) => {
+              const Icon = value.icon;
+              return (
+                <div 
+                  key={index}
+                  className="text-center p-6 rounded-2xl hover:bg-blue-50 transition-all group"
+                >
+                  <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-green-500 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+                    <Icon className="text-white" size={32} />
+                  </div>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">
+                    {value.title}
+                  </h3>
+                  <p className="text-gray-600">
+                    {value.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Milestones */}
+      <section className="py-20 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Our Journey
+            </h2>
+            <p className="text-lg text-gray-600">
+              Key milestones in our growth story
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {milestones.map((milestone, index) => (
+              <div 
+                key={index}
+                className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow text-center"
+              >
+                <div className="text-4xl font-bold text-blue-600 mb-2">
+                  {milestone.year}
+                </div>
+                <h3 className="text-lg font-bold text-gray-900 mb-2">
+                  {milestone.title}
+                </h3>
+                <p className="text-sm text-gray-600">
+                  {milestone.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Leadership */}
+      <section className="py-20 bg-white">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-12">
+            Leadership
+          </h2>
+          
+          <div className="bg-gradient-to-br from-blue-50 to-green-50 p-8 md:p-12 rounded-3xl">
+            <div className="w-32 h-32 bg-gradient-to-br from-blue-600 to-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+              <span className="text-white text-4xl font-bold">
+                {companyInfo.owner.split(' ').map(n => n[0]).join('')}
+              </span>
+            </div>
+            <h3 className="text-2xl font-bold text-gray-900 mb-2">
+              {companyInfo.owner}
+            </h3>
+            <p className="text-lg text-blue-600 font-medium mb-4">
+              Founder & Managing Director
+            </p>
+            <p className="text-gray-700 leading-relaxed max-w-2xl mx-auto">
+              With a deep understanding of the pharmaceutical industry and a vision for creating a trusted distribution network, {companyInfo.owner} founded Har Krishna Pharma to bridge the gap between manufacturers and distributors. Under his leadership, the company has grown to become a trusted name in pharmaceutical wholesale distribution.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Certifications */}
+      <section className="py-20 bg-gradient-to-br from-blue-600 to-blue-700 text-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Certifications & Compliance
+            </h2>
+            <p className="text-xl text-blue-100">
+              Fully licensed and compliant with all pharmaceutical regulations
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="text-center p-8 bg-white/10 backdrop-blur-sm rounded-2xl">
+              <Award className="text-white mx-auto mb-4" size={48} />
+              <h3 className="text-xl font-bold mb-2">Drug License</h3>
+              <p className="text-blue-100">Authorized wholesale pharmaceutical distributor</p>
+            </div>
+            <div className="text-center p-8 bg-white/10 backdrop-blur-sm rounded-2xl">
+              <Shield className="text-white mx-auto mb-4" size={48} />
+              <h3 className="text-xl font-bold mb-2">GST Registered</h3>
+              <p className="text-blue-100">Compliant with all tax regulations</p>
+            </div>
+            <div className="text-center p-8 bg-white/10 backdrop-blur-sm rounded-2xl">
+              <Users className="text-white mx-auto mb-4" size={48} />
+              <h3 className="text-xl font-bold mb-2">Quality Certified</h3>
+              <p className="text-blue-100">ISO standards for quality management</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
