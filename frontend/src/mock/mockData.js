@@ -18,19 +18,19 @@ export const heroContent = {
 };
 
 export const stats = [
-  { number: "500+", label: "Distribution Partners" },
-  { number: "50+", label: "Manufacturer Tie-ups" },
-  { number: "15+", label: "States Covered" },
-  { number: "99.8%", label: "On-Time Delivery" }
+  { number: "50+", label: "Distribution Partners" },
+  { number: "20+", label: "Manufacturer Tie-ups" },
+  { number: "Lucknow", label: "Currently Active In" },
+  { number: "99.5%", label: "On-Time Delivery" }
 ];
 
 export const forManufacturers = {
   title: "For Pharmaceutical Manufacturers",
-  subtitle: "Expand Your Reach Through Our Distribution Network",
+  subtitle: "Expand Your Reach Through Our Distribution Network in Lucknow",
   benefits: [
     {
-      title: "Pan-India Distribution",
-      description: "Access our extensive network of verified distributors and medical shops across 15+ states",
+      title: "Local Market Expertise",
+      description: "Deep understanding of Lucknow and UP market with verified distributors and medical shops",
       icon: "Globe"
     },
     {
@@ -63,7 +63,7 @@ export const forDistributors = {
     {
       title: "Competitive Pricing",
       description: "Best wholesale rates with flexible payment terms for trusted partners",
-      icon: "DollarSign"
+      icon: "IndianRupee"
     },
     {
       title: "Guaranteed Authenticity",
@@ -72,7 +72,7 @@ export const forDistributors = {
     },
     {
       title: "Fast Delivery",
-      description: "Quick order fulfillment with delivery within 24-48 hours in major cities",
+      description: "Quick order fulfillment with delivery within 24-48 hours in Lucknow",
       icon: "Truck"
     }
   ]
@@ -155,29 +155,8 @@ export const partners = [
   { name: "Partner Pharma 6", logo: "/placeholder-logo.jpg" }
 ];
 
-export const testimonials = [
-  {
-    id: 1,
-    name: "Dr. Rajesh Kumar",
-    role: "Owner, MediCare Pharmacy Chain",
-    content: "Har Krishna Pharma has been our trusted supplier for 5 years. Their reliability and product quality are unmatched.",
-    rating: 5
-  },
-  {
-    id: 2,
-    name: "Amit Sharma",
-    role: "Supply Chain Head, Leading Pharma Co.",
-    content: "Excellent distribution network and professional handling. Our products reach even tier-3 cities efficiently.",
-    rating: 5
-  },
-  {
-    id: 3,
-    name: "Priya Mehta",
-    role: "Pharmacy Owner, Mumbai",
-    content: "Best wholesale rates and genuine products. The delivery is always on time. Highly recommended!",
-    rating: 5
-  }
-];
+// Testimonials will be added later
+export const testimonials = [];
 
 export const distributionCoverage = {
   states: [

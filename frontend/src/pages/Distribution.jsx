@@ -12,7 +12,7 @@ export const Distribution = () => {
             Our Distribution Network
           </h1>
           <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-            Comprehensive pharmaceutical distribution across India with efficient logistics and timely delivery
+            Pharmaceutical distribution in Lucknow with efficient logistics and timely delivery
           </p>
         </div>
       </section>
@@ -23,27 +23,27 @@ export const Distribution = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                Pan-India Coverage
+                Lucknow Coverage
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                We serve pharmaceutical distributors and medical shops across 15+ states with our robust supply chain network. Our strategic warehouse locations ensure quick and reliable delivery to even remote areas.
+                We serve pharmaceutical distributors and medical shops in Lucknow with our robust supply chain network. Our strategic warehouse location ensures quick and reliable delivery across the city.
               </p>
               
               <div className="grid grid-cols-2 gap-4 mb-8">
                 <div className="p-4 bg-blue-50 rounded-xl">
-                  <div className="text-3xl font-bold text-blue-600 mb-1">15+</div>
-                  <div className="text-sm text-gray-600">States Covered</div>
+                  <div className="text-3xl font-bold text-blue-600 mb-1">50+</div>
+                  <div className="text-sm text-gray-600">Active Partners</div>
                 </div>
                 <div className="p-4 bg-green-50 rounded-xl">
-                  <div className="text-3xl font-bold text-green-600 mb-1">500+</div>
-                  <div className="text-sm text-gray-600">Active Partners</div>
+                  <div className="text-3xl font-bold text-green-600 mb-1">Lucknow</div>
+                  <div className="text-sm text-gray-600">City Coverage</div>
                 </div>
                 <div className="p-4 bg-purple-50 rounded-xl">
                   <div className="text-3xl font-bold text-purple-600 mb-1">24-48h</div>
                   <div className="text-sm text-gray-600">Delivery Time</div>
                 </div>
                 <div className="p-4 bg-orange-50 rounded-xl">
-                  <div className="text-3xl font-bold text-orange-600 mb-1">99.8%</div>
+                  <div className="text-3xl font-bold text-orange-600 mb-1">99.5%</div>
                   <div className="text-sm text-gray-600">On-Time Rate</div>
                 </div>
               </div>
@@ -51,13 +51,13 @@ export const Distribution = () => {
               <div className="bg-gradient-to-br from-blue-50 to-green-50 p-6 rounded-2xl">
                 <h3 className="font-bold text-gray-900 mb-3 flex items-center gap-2">
                   <MapPin className="text-blue-600" size={20} />
-                  States We Serve
+                  Currently Operating In
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {distributionCoverage.states.map((state, index) => (
                     <span 
                       key={index}
-                      className="px-3 py-1 bg-white text-sm text-gray-700 rounded-full border border-blue-100"
+                      className="px-4 py-2 bg-white text-gray-700 rounded-full border border-blue-100 font-medium"
                     >
                       {state}
                     </span>
@@ -105,14 +105,14 @@ export const Distribution = () => {
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Our Warehouse Network
+              Our Warehouse Facility
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Strategically located warehouses with temperature-controlled storage facilities
+              Strategically located warehouse with temperature-controlled storage facilities
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="max-w-2xl mx-auto">
             {distributionCoverage.warehouses.map((warehouse, index) => (
               <div 
                 key={index}
@@ -166,15 +166,15 @@ export const Distribution = () => {
                 <Warehouse className="text-white" size={28} />
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Large Capacity</h3>
-              <p className="text-sm text-gray-600">20,000+ sq ft of total warehouse space</p>
+              <p className="text-sm text-gray-600">10,000 sq ft warehouse space</p>
             </div>
 
             <div className="text-center p-6 bg-gradient-to-br from-orange-50 to-white rounded-2xl border border-orange-100">
               <div className="w-14 h-14 bg-orange-600 rounded-xl flex items-center justify-center mx-auto mb-4">
                 <MapPin className="text-white" size={28} />
               </div>
-              <h3 className="font-bold text-gray-900 mb-2">Strategic Locations</h3>
-              <p className="text-sm text-gray-600">Warehouses in key distribution hubs</p>
+              <h3 className="font-bold text-gray-900 mb-2">Strategic Location</h3>
+              <p className="text-sm text-gray-600">Centrally located in Lucknow</p>
             </div>
           </div>
         </div>

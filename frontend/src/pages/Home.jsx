@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { 
-  Globe, Zap, Shield, BarChart, Package, DollarSign, 
+  Globe, Zap, Shield, BarChart, Package, IndianRupee, 
   BadgeCheck, Truck, Award, Link as LinkIcon, Handshake, 
-  CheckCircle, ArrowRight, Star 
+  CheckCircle, ArrowRight 
 } from 'lucide-react';
 import { 
   heroContent, stats, forManufacturers, forDistributors, 
@@ -11,7 +11,7 @@ import {
 } from '../mock/mockData';
 
 const iconMap = {
-  Globe, Zap, Shield, BarChart, Package, DollarSign,
+  Globe, Zap, Shield, BarChart, Package, IndianRupee,
   BadgeCheck, Truck, Award, Link: LinkIcon, Handshake, CheckCircle
 };
 
@@ -206,42 +206,6 @@ export const Home = () => {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              What Our Partners Say
-            </h2>
-            <p className="text-lg text-gray-600">
-              Trusted by hundreds of businesses across India
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {testimonials.map((testimonial) => (
-              <div 
-                key={testimonial.id}
-                className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow"
-              >
-                <div className="flex gap-1 mb-4">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} size={20} className="fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-6 italic">
-                  "{testimonial.content}"
-                </p>
-                <div>
-                  <div className="font-bold text-gray-900">{testimonial.name}</div>
-                  <div className="text-sm text-gray-600">{testimonial.role}</div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Partners Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4">
@@ -278,7 +242,7 @@ export const Home = () => {
             Ready to Partner With Us?
           </h2>
           <p className="text-xl mb-10 text-blue-100">
-            Join hundreds of satisfied manufacturers and distributors who trust us for their pharmaceutical distribution needs.
+            Join our growing network of satisfied manufacturers and distributors in Lucknow who trust us for their pharmaceutical distribution needs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
