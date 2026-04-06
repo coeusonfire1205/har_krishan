@@ -25,9 +25,10 @@ export const Enquiry = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     
-    // Mock submission - will be replaced with actual API call
+    // Mock submission - Backend will send email to jaspaljaspaal@gmail.com
     console.log('Product enquiry submitted:', formData);
-    toast.success('Your enquiry has been submitted successfully! Our team will contact you soon.');
+    console.log('Will be sent to: jaspaljaspaal@gmail.com');
+    toast.success('Your enquiry has been submitted successfully! We will contact you soon via email.');
     
     // Reset form
     setFormData({
@@ -245,7 +246,7 @@ export const Enquiry = () => {
                   <Send size={20} />
                 </button>
                 <p className="text-sm text-gray-500 text-center mt-4">
-                  Our team will review your enquiry and get back to you within 24 hours
+                  Your enquiry will be sent to our team at jaspaljaspaal@gmail.com and we'll respond within 24 hours
                 </p>
               </div>
             </form>

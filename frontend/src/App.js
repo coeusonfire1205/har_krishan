@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Toaster } from 'sonner';
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
+import { WhatsAppButton } from "./components/WhatsAppButton";
 import { Home } from "./pages/Home";
 import { About } from "./pages/About";
 import { Products } from "./pages/Products";
@@ -32,6 +33,7 @@ function App() {
                 <Route path="/enquiry" element={<Enquiry />} />
               </Routes>
               <Footer />
+              <WhatsAppButton />
             </>
           } />
         </Routes>

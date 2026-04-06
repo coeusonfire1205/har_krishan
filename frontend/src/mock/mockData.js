@@ -20,7 +20,7 @@ export const heroContent = {
 export const stats = [
   { number: "50+", label: "Distribution Partners" },
   { number: "20+", label: "Manufacturer Tie-ups" },
-  { number: "Lucknow", label: "Currently Active In" },
+  { number: "UP", label: "State Coverage" },
   { number: "99.5%", label: "On-Time Delivery" }
 ];
 
@@ -86,7 +86,7 @@ export const whatWeDo = [
   },
   {
     title: "Storage & Safety",
-    description: "Maintain proper temperature-controlled storage conditions with full regulatory compliance and safety standards",
+    description: "Maintain proper storage conditions with full regulatory compliance and safety standards",
     icon: "Warehouse"
   },
   {
@@ -131,9 +131,9 @@ export const whyChooseUs = [
     icon: "Award"
   },
   {
-    title: "Temperature-Controlled Storage",
-    description: "10,000 sq ft facility with proper temperature control, safety measures, and compliance standards",
-    icon: "Thermometer"
+    title: "Quality Storage",
+    description: "Proper storage facility with safety measures and full regulatory compliance standards",
+    icon: "Warehouse"
   },
   {
     title: "Expiry Management",
@@ -206,13 +206,7 @@ export const testimonials = [];
 
 export const distributionCoverage = {
   states: [
-    "Uttar Pradesh", "Delhi NCR", "Maharashtra", "Gujarat", "Rajasthan",
-    "Punjab", "Haryana", "Madhya Pradesh", "Bihar", "West Bengal",
-    "Karnataka", "Tamil Nadu", "Andhra Pradesh", "Telangana", "Uttarakhand"
+    "Uttar Pradesh"
   ],
-  warehouses: [
-    { city: "Lucknow", type: "Main Warehouse", capacity: "10,000 sq ft" },
-    { city: "Delhi", type: "Regional Hub", capacity: "5,000 sq ft" },
-    { city: "Mumbai", type: "Regional Hub", capacity: "5,000 sq ft" }
-  ]
+  location: "Lucknow"
 };

@@ -12,7 +12,7 @@ export const Distribution = () => {
             Our Distribution Network
           </h1>
           <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-            Pharmaceutical distribution in Lucknow with efficient logistics and timely delivery
+            Pharmaceutical distribution in Uttar Pradesh with efficient logistics and timely delivery
           </p>
         </div>
       </section>
@@ -23,10 +23,10 @@ export const Distribution = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                Lucknow Coverage
+                Uttar Pradesh Coverage
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                We serve pharmaceutical distributors and medical shops in Lucknow with our robust supply chain network. Our strategic warehouse location ensures quick and reliable delivery across the city.
+                We serve pharmaceutical distributors and medical shops across Uttar Pradesh with our robust supply chain network. Based in Lucknow, we ensure quick and reliable delivery.
               </p>
               
               <div className="grid grid-cols-2 gap-4 mb-8">
@@ -35,8 +35,8 @@ export const Distribution = () => {
                   <div className="text-sm text-gray-600">Active Partners</div>
                 </div>
                 <div className="p-4 bg-green-50 rounded-xl">
-                  <div className="text-3xl font-bold text-green-600 mb-1">Lucknow</div>
-                  <div className="text-sm text-gray-600">City Coverage</div>
+                  <div className="text-3xl font-bold text-green-600 mb-1">Uttar Pradesh</div>
+                  <div className="text-sm text-gray-600">State Coverage</div>
                 </div>
                 <div className="p-4 bg-purple-50 rounded-xl">
                   <div className="text-3xl font-bold text-purple-600 mb-1">24-48h</div>
@@ -62,6 +62,11 @@ export const Distribution = () => {
                       {state}
                     </span>
                   ))}
+                </div>
+                <div className="mt-4">
+                  <p className="text-sm text-gray-600">
+                    <span className="font-semibold text-gray-900">Based in:</span> {distributionCoverage.location}
+                  </p>
                 </div>
               </div>
             </div>
@@ -100,38 +105,6 @@ export const Distribution = () => {
         </div>
       </section>
 
-      {/* Warehouses Section */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Our Warehouse Facility
-            </h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Strategically located warehouse with temperature-controlled storage facilities
-            </p>
-          </div>
-
-          <div className="max-w-2xl mx-auto">
-            {distributionCoverage.warehouses.map((warehouse, index) => (
-              <div 
-                key={index}
-                className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow"
-              >
-                <div className="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-4">
-                  <Warehouse className="text-blue-600" size={32} />
-                </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">
-                  {warehouse.city}
-                </h3>
-                <p className="text-sm text-gray-600 mb-1">{warehouse.type}</p>
-                <p className="text-sm text-blue-600 font-medium">{warehouse.capacity}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Logistics Capabilities */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4">
@@ -144,37 +117,37 @@ export const Distribution = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="text-center p-6 bg-gradient-to-br from-blue-50 to-white rounded-2xl border border-blue-100">
-              <div className="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center mx-auto mb-4">
-                <Package className="text-white" size={28} />
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div className="text-center p-8 bg-gradient-to-br from-blue-50 to-white rounded-2xl border border-blue-100">
+              <div className="w-16 h-16 bg-blue-600 rounded-xl flex items-center justify-center mx-auto mb-4">
+                <Package className="text-white" size={32} />
               </div>
-              <h3 className="font-bold text-gray-900 mb-2">Cold Chain Storage</h3>
-              <p className="text-sm text-gray-600">Temperature-controlled facilities for sensitive medicines</p>
+              <h3 className="font-bold text-gray-900 mb-2 text-lg">Quality Storage</h3>
+              <p className="text-gray-600">Proper storage facilities maintaining quality and safety standards</p>
             </div>
 
-            <div className="text-center p-6 bg-gradient-to-br from-green-50 to-white rounded-2xl border border-green-100">
-              <div className="w-14 h-14 bg-green-600 rounded-xl flex items-center justify-center mx-auto mb-4">
-                <TrendingUp className="text-white" size={28} />
+            <div className="text-center p-8 bg-gradient-to-br from-green-50 to-white rounded-2xl border border-green-100">
+              <div className="w-16 h-16 bg-green-600 rounded-xl flex items-center justify-center mx-auto mb-4">
+                <TrendingUp className="text-white" size={32} />
               </div>
-              <h3 className="font-bold text-gray-900 mb-2">Real-time Tracking</h3>
-              <p className="text-sm text-gray-600">Monitor your shipments at every stage</p>
+              <h3 className="font-bold text-gray-900 mb-2 text-lg">Real-time Tracking</h3>
+              <p className="text-gray-600">Monitor your shipments at every stage of delivery</p>
             </div>
 
-            <div className="text-center p-6 bg-gradient-to-br from-purple-50 to-white rounded-2xl border border-purple-100">
-              <div className="w-14 h-14 bg-purple-600 rounded-xl flex items-center justify-center mx-auto mb-4">
-                <Warehouse className="text-white" size={28} />
+            <div className="text-center p-8 bg-gradient-to-br from-purple-50 to-white rounded-2xl border border-purple-100">
+              <div className="w-16 h-16 bg-purple-600 rounded-xl flex items-center justify-center mx-auto mb-4">
+                <Warehouse className="text-white" size={32} />
               </div>
-              <h3 className="font-bold text-gray-900 mb-2">Large Capacity</h3>
-              <p className="text-sm text-gray-600">10,000 sq ft warehouse space</p>
+              <h3 className="font-bold text-gray-900 mb-2 text-lg">Lucknow Based</h3>
+              <p className="text-gray-600">Centrally located facility in Lucknow for efficient distribution</p>
             </div>
 
-            <div className="text-center p-6 bg-gradient-to-br from-orange-50 to-white rounded-2xl border border-orange-100">
-              <div className="w-14 h-14 bg-orange-600 rounded-xl flex items-center justify-center mx-auto mb-4">
-                <MapPin className="text-white" size={28} />
+            <div className="text-center p-8 bg-gradient-to-br from-orange-50 to-white rounded-2xl border border-orange-100">
+              <div className="w-16 h-16 bg-orange-600 rounded-xl flex items-center justify-center mx-auto mb-4">
+                <MapPin className="text-white" size={32} />
               </div>
-              <h3 className="font-bold text-gray-900 mb-2">Strategic Location</h3>
-              <p className="text-sm text-gray-600">Centrally located in Lucknow</p>
+              <h3 className="font-bold text-gray-900 mb-2 text-lg">Wide Coverage</h3>
+              <p className="text-gray-600">Serving pharmaceutical needs across Uttar Pradesh</p>
             </div>
           </div>
         </div>
