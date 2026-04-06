@@ -1,7 +1,7 @@
 // Mock data for Har Krishna Pharma website
 
 export const companyInfo = {
-  name: "Har Krishna Pharma",
+  name: "HAR KRISHAN PHARMA",
   tagline: "Delivering Trust, Distributing Health.",
   owner: "Jaspal Singh",
   phone: "8009004666",

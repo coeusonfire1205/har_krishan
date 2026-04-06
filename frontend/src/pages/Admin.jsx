@@ -45,7 +45,7 @@ export const Admin = () => {
             Admin Portal
           </h1>
           <p className="text-blue-100">
-            Har Krishna Pharma Management System
+            HAR KRISHAN PHARMA Management System
           </p>
         </div>
 

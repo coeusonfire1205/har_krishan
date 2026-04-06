@@ -39,7 +39,7 @@ export const About = () => {
       <section className="bg-gradient-to-br from-blue-600 to-green-600 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">
-            About Har Krishna Pharma
+            About HAR KRISHAN PHARMA
           </h1>
           <p className="text-xl text-blue-100 max-w-3xl mx-auto">
             Building Lucknow's most trusted pharmaceutical distribution network
@@ -82,7 +82,7 @@ export const About = () => {
           </h2>
           <div className="bg-white p-8 md:p-12 rounded-3xl shadow-xl">
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              Founded by <span className="font-semibold text-blue-600">{companyInfo.owner}</span>, Har Krishna Pharma began with a clear mission: to act as the vital middle link between pharmaceutical manufacturers and healthcare providers like pharmacies, hospitals, and clinics in Lucknow.
+              Founded by <span className="font-semibold text-blue-600">{companyInfo.owner}</span>, HAR KRISHAN PHARMA began with a clear mission: to act as the vital middle link between pharmaceutical manufacturers and healthcare providers like pharmacies, hospitals, and clinics in Lucknow.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
               We ensure that medicines and medical products move efficiently from factories to where patients can access them. Through proper procurement, temperature-controlled storage, efficient logistics, and strict regulatory compliance, we make healthcare more accessible.
