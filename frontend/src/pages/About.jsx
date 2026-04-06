@@ -6,23 +6,23 @@ export const About = () => {
   const values = [
     {
       icon: Shield,
-      title: "Trust & Integrity",
-      description: "Building long-term relationships through honest and transparent business practices"
+      title: "Regulatory Compliance",
+      description: "100% compliance with government rules for drug handling, storage, and distribution"
     },
     {
       icon: TrendingUp,
-      title: "Efficiency",
-      description: "Streamlined operations ensuring timely delivery and optimal supply chain performance"
+      title: "Inventory Excellence",
+      description: "Advanced tracking of stock levels, expiry dates, and optimal inventory turnover"
     },
     {
       icon: Award,
-      title: "Quality Assurance",
-      description: "Rigorous quality checks at every stage to guarantee authentic pharmaceutical products"
+      title: "Quality & Safety",
+      description: "Maintain proper temperature-controlled storage conditions and safety standards"
     },
     {
       icon: Users,
-      title: "Customer Focus",
-      description: "Dedicated support and personalized service for all our business partners"
+      title: "Healthcare Focus",
+      description: "Dedicated to ensuring medicine availability across Lucknow's healthcare network"
     }
   ];
 
@@ -82,13 +82,13 @@ export const About = () => {
           </h2>
           <div className="bg-white p-8 md:p-12 rounded-3xl shadow-xl">
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              Founded by <span className="font-semibold text-blue-600">{companyInfo.owner}</span>, Har Krishna Pharma began with a simple yet powerful vision: to create a trustworthy pharmaceutical distribution network in Lucknow that serves both manufacturers and distributors with equal dedication.
+              Founded by <span className="font-semibold text-blue-600">{companyInfo.owner}</span>, Har Krishna Pharma began with a clear mission: to act as the vital middle link between pharmaceutical manufacturers and healthcare providers like pharmacies, hospitals, and clinics in Lucknow.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              Starting from our headquarters in Lucknow, we have built strong relationships with pharmaceutical manufacturers and local distributors. Our success is built on the foundation of trust, quality, and unwavering commitment to our partners.
+              We ensure that medicines and medical products move efficiently from factories to where patients can access them. Through proper procurement, temperature-controlled storage, efficient logistics, and strict regulatory compliance, we make healthcare more accessible.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed">
-              Today, we are proud to be a trusted distribution partner for pharmaceutical manufacturers and the reliable supplier for medical shops and distributors across Lucknow. Every day, we work towards making quality healthcare accessible to the people of our city.
+              Today, we proudly serve 50+ pharmacies and healthcare providers in Lucknow, working with 20+ leading pharmaceutical manufacturers. Our role is crucial in ensuring medicine availability, maintaining quality standards, and enabling faster response during health emergencies.
             </p>
           </div>
         </div>

@@ -2,17 +2,19 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { 
   Globe, Zap, Shield, BarChart, Package, IndianRupee, 
-  BadgeCheck, Truck, Award, Link as LinkIcon, Handshake, 
-  CheckCircle, ArrowRight 
+  BadgeCheck, Truck, Award, CheckCircle, ArrowRight,
+  ShoppingCart, Warehouse, ClipboardList, Heart, TrendingDown,
+  Thermometer, Calendar
 } from 'lucide-react';
 import { 
   heroContent, stats, forManufacturers, forDistributors, 
-  whyChooseUs, testimonials, partners 
+  whatWeDo, whyWeAreImportant, whyChooseUs, testimonials, partners 
 } from '../mock/mockData';
 
 const iconMap = {
   Globe, Zap, Shield, BarChart, Package, IndianRupee,
-  BadgeCheck, Truck, Award, Link: LinkIcon, Handshake, CheckCircle
+  BadgeCheck, Truck, Award, CheckCircle, ShoppingCart, Warehouse,
+  ClipboardList, Heart, TrendingDown, Thermometer, Calendar
 };
 
 export const Home = () => {
@@ -74,6 +76,78 @@ export const Home = () => {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* What We Do Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              What We Do
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              As a pharmaceutical distributor, we act as the vital middle link between drug manufacturers and healthcare providers like pharmacies, hospitals, and clinics
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {whatWeDo.map((item, index) => {
+              const Icon = iconMap[item.icon];
+              return (
+                <div 
+                  key={index}
+                  className="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl border border-blue-100 hover:shadow-lg transition-all"
+                >
+                  <div className="w-14 h-14 bg-blue-600 rounded-xl flex items-center justify-center mb-4">
+                    <Icon className="text-white" size={28} />
+                  </div>
+                  <h3 className="text-lg font-bold text-gray-900 mb-2">
+                    {item.title}
+                  </h3>
+                  <p className="text-sm text-gray-600">
+                    {item.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Why We Are Important Section */}
+      <section className="py-20 bg-gradient-to-br from-green-50 to-blue-50">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Why Pharmaceutical Distributors Matter
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              We ensure medicines and medical products move efficiently from factories to where patients can access them
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {whyWeAreImportant.map((item, index) => {
+              const Icon = iconMap[item.icon];
+              return (
+                <div 
+                  key={index}
+                  className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all"
+                >
+                  <div className="w-14 h-14 bg-gradient-to-br from-green-600 to-blue-600 rounded-xl flex items-center justify-center mb-4">
+                    <Icon className="text-white" size={28} />
+                  </div>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">
+                    {item.title}
+                  </h3>
+                  <p className="text-gray-600">
+                    {item.description}
+                  </p>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -178,7 +252,7 @@ export const Home = () => {
               Why Choose Har Krishna Pharma?
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Built on trust, driven by excellence
+              Your trusted partner with proven expertise in pharmaceutical distribution
             </p>
           </div>
 
@@ -188,10 +262,10 @@ export const Home = () => {
               return (
                 <div 
                   key={index}
-                  className="text-center p-6 rounded-2xl hover:bg-blue-50 transition-colors"
+                  className="bg-gradient-to-br from-blue-50 to-white p-6 rounded-2xl border border-blue-100 hover:shadow-lg transition-all"
                 >
-                  <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-green-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                    <Icon className="text-white" size={32} />
+                  <div className="w-14 h-14 bg-gradient-to-br from-blue-600 to-green-500 rounded-xl flex items-center justify-center mb-4">
+                    <Icon className="text-white" size={28} />
                   </div>
                   <h3 className="text-lg font-bold text-gray-900 mb-2">
                     {item.title}

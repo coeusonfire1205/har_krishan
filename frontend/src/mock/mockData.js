@@ -78,25 +78,71 @@ export const forDistributors = {
   ]
 };
 
+export const whatWeDo = [
+  {
+    title: "Procurement",
+    description: "Buy medicines in bulk from pharmaceutical manufacturers, ensuring best prices and consistent supply",
+    icon: "ShoppingCart"
+  },
+  {
+    title: "Storage & Safety",
+    description: "Maintain proper temperature-controlled storage conditions with full regulatory compliance and safety standards",
+    icon: "Warehouse"
+  },
+  {
+    title: "Logistics & Delivery",
+    description: "Efficient transport of drugs to pharmacies, hospitals, and clinics with timely delivery",
+    icon: "Truck"
+  },
+  {
+    title: "Inventory Management",
+    description: "Track stock levels, monitor expiry dates, and ensure optimal inventory turnover",
+    icon: "ClipboardList"
+  }
+];
+
+export const whyWeAreImportant = [
+  {
+    title: "Medicine Availability",
+    description: "Ensure availability of essential medicines across Lucknow, bridging the gap between manufacturers and healthcare providers",
+    icon: "Heart"
+  },
+  {
+    title: "Reduced Burden",
+    description: "Take the logistics complexity away from manufacturers and healthcare providers, letting them focus on what they do best",
+    icon: "TrendingDown"
+  },
+  {
+    title: "Quality & Safety",
+    description: "Maintain strict quality and safety standards throughout the supply chain with full regulatory compliance",
+    icon: "Shield"
+  },
+  {
+    title: "Emergency Response",
+    description: "Enable faster response during health emergencies with our efficient distribution network",
+    icon: "Zap"
+  }
+];
+
 export const whyChooseUs = [
   {
-    title: "Certified & Compliant",
-    description: "Licensed pharmaceutical wholesale distributor with all necessary certifications",
+    title: "Licensed & Certified",
+    description: "Fully licensed pharmaceutical wholesale distributor with all necessary certifications and compliance",
     icon: "Award"
   },
   {
-    title: "Strong Supply Chain",
-    description: "Temperature-controlled warehousing and efficient logistics network",
-    icon: "Link"
+    title: "Temperature-Controlled Storage",
+    description: "10,000 sq ft facility with proper temperature control, safety measures, and compliance standards",
+    icon: "Thermometer"
   },
   {
-    title: "Trusted Partnerships",
-    description: "Long-standing relationships with leading pharma companies",
-    icon: "Handshake"
+    title: "Expiry Management",
+    description: "Advanced inventory system to track stock levels and expiry dates, ensuring fresh stock rotation",
+    icon: "Calendar"
   },
   {
-    title: "Quality Assurance",
-    description: "Rigorous quality checks at every stage of the distribution process",
+    title: "Reliable Delivery",
+    description: "99.5% on-time delivery rate with efficient logistics to pharmacies, hospitals, and clinics",
     icon: "CheckCircle"
   }
 ];
